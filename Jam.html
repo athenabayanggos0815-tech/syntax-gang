@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jam Dalinoc — Profile</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #4A5E6A; color: #202020; font: 16px/1.5 Arial, sans-serif; }
+    .page { width: min(1050px, 90%); margin: auto; }
+    header { padding: 24px 0; display: flex; justify-content: space-between; border-bottom: 1px solid #b8b8b5; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+    .hero { padding: 80px 0 65px; border-bottom: 1px solid #b8b8b5; }
+    .photo-id { display: flex; align-items: center; gap: 18px; width: min(390px, 100%); margin: 26px 0 0; padding: 16px; background: #f5f5f2; border: 1px solid #b8b8b5; }
+    .photo-slot { width: 88px; height: 108px; flex: 0 0 88px; object-fit: cover; }
+    .photo-meta { color: #555; font-size: 13px; }
+    .photo-meta strong { display: block; margin: 5px 0; color: #202020; font-size: 18px; }
+    .eyebrow { font: 12px Consolas, monospace; text-transform: uppercase; letter-spacing: .12em; color: #686866; }
+    h1 { margin: 14px 0; font-size: clamp(58px, 12vw, 132px); letter-spacing: -.09em; line-height: .88; font-weight: 800; }
+    .place { font-size: 18px; color: #666; }
+    .intro { max-width: 520px; margin-top: 26px; color: #555; font-size: 18px; }
+    .content { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #b8b8b5; border: 1px solid #b8b8b5; margin: 38px 0; }
+    article { min-height: 190px; padding: 25px; background: #f5f5f2; }
+    article h2 { margin: 24px 0 6px; font-size: 27px; letter-spacing: -.04em; }
+    article p { margin: 0; color: #5d5d5a; }
+    .song { grid-column: 1 / -1; min-height: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #d7d7d3; }
+    .song h2 { margin: 5px 0 0; }
+    .note { font-size: 36px; color: #777; }
+    footer { padding: 18px 0 28px; display: flex; justify-content: space-between; color: #686866; font: 11px Consolas, monospace; }
+
+    @media (max-width: 650px) {
+      .hero { padding: 60px 0 45px; }
+      .content { grid-template-columns: 1fr; }
+      .song { grid-column: auto; }
+      footer { gap: 10px; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main>
+      <section class="hero">
+        <div class="eyebrow">A little about me</div>
+        <h1>Jam<br>Dalinoc.</h1>
+        <div class="place">City of Batac · Sumader</div>
+        <p class="intro">I love to dance and make projects. When I’m taking it easy, I enjoy sleeping and watching.</p>
+      </section>
+
+      <aside class="photo-id" aria-label="Photo ID profile card">
+        <img class="photo-slot" src="jam.jpg" alt="Photo of Jam Dalinoc">
+        <div class="photo-meta">
+          <div class="eyebrow">jam</div>
+          <strong>Jam Dalinoc</strong>
+          ICA · Grade 8 · 14
+        </div>
+      </aside>
+
+      <section class="content" aria-label="Jam's interests">
+        <article>
+          <div class="eyebrow">01 / Personal Details</div>
+          <h2>Background info</h2>
+          <p>Studies at Immaculate Conception Academy, 8 - Faustina and 14 years old</p>
+        </article>
+        <article>
+          <div class="eyebrow">02 / I love</div>
+          <h2>Making & moving</h2>
+          <p>Dancing and making projects.</p>
+        </article>
+        <article>
+          <div class="eyebrow">03 / Nicknames</div>
+          <h2>Jammy & Jamorant</h2>
+          <p>Also known by these nicknames.</p>
+        </article>
+        <article>
+          <h2>Quote</h2>
+          <p>Pinagtagpo pero hindi itinadhana,ang pinakamasakit na kwento ng dalawang taong nagmahalan sa maling pagkakataon.</p>
+        </article>
+        <article class="song">
+          <div>
+            <div class="eyebrow">On repeat</div>
+            <h2>“Stuck” — LANY</h2>
+          </div>
+          <div class="note" aria-hidden="true">♪</div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

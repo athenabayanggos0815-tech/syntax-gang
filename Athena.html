@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Little Space</title>
+  <style>
+    * { box-sizing: border-box; }
+    {
+     <body margin: 0;
+      color: #382d49;
+      background: #faf8ff;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    header, main, footer { width: min(900px, 90%); margin: auto; }
+    header { padding: 24px 0; display: flex; justify-content: space-between; }
+    .logo { color: #60477e; font-weight: bold; }
+    nav { display: flex; gap: 22px; }
+    a { color: inherit; text-decoration: none; }
+    nav a:hover { color: #8b68b2; }
+    .hero {
+      margin: 45px 0;
+      padding: 55px 40px;
+      border-radius: 18px;
+      background: #eee7fa;
+    }
+	 .photo-id { display: flex; align-items: center; gap: 18px; width: min(390px, 100%); margin: 26px 0 0; padding: 16px; background: #f5f5f2; border: 1px solid #b8b8b5; }
+    .photo-slot { width: 88px; height: 108px; flex: 0 0 88px; object-fit: cover; }
+    .photo-meta { color: #555; font-size: 13px; }
+    .photo-meta strong { display: block; margin: 5px 0; color: #202020; font-size: 18px; }
+    .eyebrow {
+      color: #80649f;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; }
+    h1 { margin: 12px 0; font-size: clamp(42px, 8vw, 68px); line-height: 1.05; }
+    h1 span { color: #8b68b2; }
+    .intro { max-width: 480px; color: #726a7d; }
+
+    .<td><img src=">
+      width: 160px;
+      height: 160px;
+      margin-top: 20px;
+      border: 2px dashed #8b68b2;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: #80649f;
+      background: #faf8ff;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 17px;
+      border-radius: 5px;
+      background: #735794;
+      color: white;
+    }
+    section.profile { padding: 18px 0 55px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      padding: 22px;
+      border-radius: 12px;
+      background: white;
+      border: 1px solid #eee8f5;
+    }
+    .card h3 { margin: 10px 0 4px; font-size: 23px; }
+    .card p { margin: 0; color: #726a7d; font-size: 14px; }
+    footer {
+      padding: 22px 0;
+      color: #837a8d;
+      font-size: 12px;
+      border-top: 1px solid #e9e2f1;
+    }
+    @media (max-width: 650px) {
+      header { align-items: center; }
+      nav { gap: 12px; font-size: 13px; }
+      .hero { margin: 25px 0; padding: 38px 25px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#top">my little space</a>
+    <nav aria-label="Main navigation">
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow">A little introduction</div>
+      <h1>Hello, I’m<br><span>Athena Bayanggos.</span></h1>
+      <p class="intro">Quote: in this town, everyone goes to parties except me. Huss huss huss, huss huss huss╰（‵□′）╯</p>
+
+      <img class="photo-slot" src="athena.jpg" alt="Photo of Athena Bayanggos">
+       
+      </div>
+
+      <a class="button" href="#about">Get to know me</a>
+    </section>
+
+    <section class="profile" id="about">
+      <h2>A few things about me</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="eyebrow">The basics</div>
+          <h3>Athena (┬┬﹏┬┬)</h3>
+          <ul>
+            <lit>From:City of Batac, Quiling Norte</lit>
+            <lit>Nickname: Calli or Tina</lit>
+            <lit>School: Immaculate Conception Academy (ICA), 8 - St. Faustina</lit>
+            <lit>Age:13</lit>
+          </ul>
+        </article>
+
+        <article class="card" id="favorites">
+          <div class="eyebrow">Things I love</div>
+          <h3>Favorites (≧∇≦)ﾉ</h3>
+          <ul>
+            <lit>Hobbies: Gaming and Sleeping</lit>
+            <lit>Song: Casual by Chappell</lit>
+            <lit>Colors: Lavender and Gold</lit>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="eyebrow">Just for fun</div>
+          <h3>A fun fact `(*>﹏<*)′</h3>
+          <ul>
+            <lit>I love animes, especially Chainsaw Man and games with anime-like artstyles like Genshin Impact</lit>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
